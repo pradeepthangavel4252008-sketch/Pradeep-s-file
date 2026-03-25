@@ -1,0 +1,12 @@
+Sample File
+
+This is a sample text file uploaded to my GitHub repository.
+
+Purpose:
+- To demonstrate file upload
+- To practice using GitHub
+- To understand version control basics
+
+This project is part of my learning journey.
+
+Thank you for visiting!
